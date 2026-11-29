@@ -10,4 +10,4 @@ python3 ia_motor.py configurar metadados --tipo assinatura --motor codex --model
 
 O cron/publicador lê a configuração em cada chamada. Mudar o arquivo vale para os publicadores que chamam yt-pubx (clima e filas inclusive); canais, tokens, histórico e prevenção de duplicatas são preservados. Nenhuma conta é configurada no repo. Para instalação nova copie ia.exemplo.yaml para sua pasta de configuração antes de personalizar. API não autorizada falha antes de ler a chave. Valores de credenciais nunca entram no YAML, argumentos ou telemetria.
 
-Metadados são criados em PT; canais de outros idiomas passam pelo inema-traduz pela assinatura. A tradução não troca junto com o gerador e é validada antes de publicar.
+Metadados são criados em PT; canais de outros idiomas passam pelo arckhe-traduz pela assinatura. A tradução não troca junto com o gerador e é validada antes de publicar.

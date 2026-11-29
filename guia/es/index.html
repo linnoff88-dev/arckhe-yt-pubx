@@ -1,20 +1,21 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>yt-pubx — publica cualquier video en YouTube con un comando</title>
 <meta name="description" content="yt-pubx publica videos en YouTube con título, descripción, etiquetas y miniatura escritos y diseñados por Codex CLI. Varios canales, dry-run, programación.">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/yt-pubx/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/yt-pubx/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/yt-pubx/guia/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-yt-pubx/yt-pubx/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-yt-pubx/yt-pubx/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-yt-pubx/yt-pubx/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
@@ -39,8 +40,8 @@
   nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
   nav .brand .emoji{font-size:1.25rem}
   nav .sep{color:var(--mut);opacity:.45}
-  nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-  nav .inema:hover{filter:brightness(1.15)}
+  nav .arckhe{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .arckhe:hover{filter:brightness(1.15)}
   nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .pro:hover{filter:brightness(1.15)}
   nav .clubpro{display:inline-flex;align-items:center;gap:6px}
@@ -50,7 +51,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -84,7 +85,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -107,9 +108,9 @@
   <a class="brand" href="#top"><span class="emoji">📤</span> yt-pubx</a>
   <span class="sep">|</span>
   <span class="clubpro">
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-yt-pubx" target="_blank" rel="noopener">ARCKHé AI</a>
     <span class="sep">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="pro" href="https://arckhe.pro" target="_blank" rel="noopener">PRO</a>
   </span>
   <div class="links">
     <a class="sec" href="#oque">Qué es</a>
@@ -119,7 +120,7 @@
     <a class="sec" href="#roadmap">Roadmap</a>
     <span class="lang"><a href="../">PT</a><a href="../en/">EN</a><a class="on" href="./">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema">🌙</button>
-    <a class="btn" href="https://github.com/inematds/yt-pubx" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/yt-pubx" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -132,7 +133,7 @@
       <p class="lead">Tú indicas el video y das el contexto. Codex escribe el título, la descripción y las etiquetas y diseña el arte de la miniatura; yt-pubx aplica tu marca, publica en el canal correcto y te devuelve el enlace.</p>
       <div class="cta">
         <a class="btn" href="#guia">Empezar la guía</a>
-        <a class="btn ghost" href="https://github.com/inematds/yt-pubx" target="_blank" rel="noopener">Ver en GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/yt-pubx" target="_blank" rel="noopener">Ver en GitHub</a>
       </div>
     </div>
     <figure><img src="../assets/banner-es.jpg" alt="Banner de yt-pubx: publica en YouTube con un comando"></figure>
@@ -196,7 +197,7 @@
   <div class="step"><div class="b">1</div><div>
     <h3>Instala y crea la configuración</h3>
     <p>Clona el repositorio, deja el comando en el PATH y genera el archivo de ejemplo en <code>~/.config/yt-pubx/config.json</code>.</p>
-<pre><span class="k">git clone</span> <span class="s">https://github.com/inematds/yt-pubx.git</span>
+<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/yt-pubx.git</span>
 <span class="k">cd</span> yt-pubx && <span class="k">ln -s</span> "$PWD/yt-pubx" ~/.local/bin/yt-pubx
 <span class="k">yt-pubx init</span></pre>
   </div></div>
@@ -225,7 +226,7 @@
     <p>Abre el navegador; entra con la cuenta dueña del canal y acepta. El token queda en <code>~/.config/yt-pubx/tokens/</code> con permiso 600. Para otro canal, crea otro bloque y repite con su nombre.</p>
 <pre><span class="k">yt-pubx auth</span> principal --client-secret ~/.config/yt-pubx/client_secret_XXXX.json
 <span class="k">yt-pubx canais</span>   <span class="c"># * principal  Mi Canal  ...  ok</span></pre>
-<p><strong>¿Error en la autorización?</strong> <code>redirect_uri_mismatch</code>, enlace cortado, navegador en otra máquina: el <a href="https://github.com/inematds/yt-pubx/blob/main/docs/autorizar-canal.es.md">paso a paso sin términos técnicos</a> muestra cada error de Google y la salida. Si la página final da error de conexión, copia la URL de la barra y pégala en la terminal del <code>auth</code>.</p>
+<p><strong>¿Error en la autorización?</strong> <code>redirect_uri_mismatch</code>, enlace cortado, navegador en otra máquina: el <a href="https://github.com/linnoff88-dev/yt-pubx/blob/main/docs/autorizar-canal.es.md">paso a paso sin términos técnicos</a> muestra cada error de Google y la salida. Si la página final da error de conexión, copia la URL de la barra y pégala en la terminal del <code>auth</code>.</p>
   </div></div>
 
   <div class="step"><div class="b">5</div><div>
@@ -289,8 +290,8 @@ revisa título y descripción y publica con --plano &lt;carpeta&gt;/plano.json.<
   <div class="wrap">
     <div class="pill">Python</div><div class="pill">YouTube Data API v3</div><div class="pill">Codex CLI</div><div class="pill">MIT</div>
     <p style="margin-top:18px">yt-pubx · no es un producto de Google, de YouTube ni de OpenAI ·
-      <a href="https://github.com/inematds/yt-pubx">github.com/inematds/yt-pubx</a> ·
-      <a href="https://inema.club">INEMA.CLUB</a></p>
+      <a href="https://github.com/linnoff88-dev/yt-pubx">github.com/linnoff88-dev/yt-pubx</a> ·
+      <a href="https://linnoff88-dev.github.io/arckhe-yt-pubx">ARCKHé AI</a></p>
   </div>
 </footer>
 

@@ -1,6 +1,6 @@
 # yt-pubx — publish any video to YouTube with one command
 
-[![yt-pubx](guia/assets/banner-en.jpg)](https://inematds.github.io/yt-pubx/guia/en/)
+[![yt-pubx](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-yt-pubx/yt-pubx/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ yt-pubx is a command-line program that publishes videos to YouTube for you. It i
 
 ## 📖 User guide
 
-Full guide (landing + step by step): **https://inematds.github.io/yt-pubx/guia/en/**
+Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-yt-pubx/yt-pubx/guia/en/**
 
 ---
 
@@ -44,7 +44,7 @@ yt-pubx publicar aula.mp4 --contexto "Lesson 3 of course X. Page: https://..." -
 ## 2. Install
 
 ```bash
-git clone https://github.com/inematds/yt-pubx.git
+git clone https://github.com/linnoff88-dev/yt-pubx.git
 cd yt-pubx
 ln -s "$PWD/yt-pubx" ~/.local/bin/yt-pubx   # optional: call it from any folder
 yt-pubx init                                 # creates ~/.config/yt-pubx/config.json

@@ -1,6 +1,6 @@
 # yt-pubx — publique qualquer vídeo no YouTube com um comando
 
-[![yt-pubx](guia/assets/banner.jpg)](https://inematds.github.io/yt-pubx/guia/)
+[![yt-pubx](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-yt-pubx/yt-pubx/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ O yt-pubx é um programa de linha de comando que publica vídeos no YouTube por 
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/yt-pubx/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-yt-pubx/yt-pubx/guia/**
 
 ---
 
@@ -44,7 +44,7 @@ yt-pubx publicar aula.mp4 --contexto "Aula 3 do curso X. Página: https://..." -
 ## 2. Instalar
 
 ```bash
-git clone https://github.com/inematds/yt-pubx.git
+git clone https://github.com/linnoff88-dev/yt-pubx.git
 cd yt-pubx
 ln -s "$PWD/yt-pubx" ~/.local/bin/yt-pubx   # opcional: chamar de qualquer pasta
 yt-pubx init                                 # cria ~/.config/yt-pubx/config.json
@@ -215,7 +215,7 @@ MIT. Projeto educacional independente; não é produto do Google, do YouTube nem
 
 ## Modelo e esforço por etapa
 
-Use Python 3.11+ com `pip install -r requirements.txt` (requests, Pillow e PyYAML). Configuração comentada em `~/.config/yt-pubx/ia.yaml`, exemplo em `ia.exemplo.yaml`; comandos em [IA.md](IA.md). Metadados configuráveis, imagem Codex pela assinatura, tradução no inema-traduz.
+Use Python 3.11+ com `pip install -r requirements.txt` (requests, Pillow e PyYAML). Configuração comentada em `~/.config/yt-pubx/ia.yaml`, exemplo em `ia.exemplo.yaml`; comandos em [IA.md](IA.md). Metadados configuráveis, imagem Codex pela assinatura, tradução no arckhe-traduz.
 
 ## Distribuição após upload
 
