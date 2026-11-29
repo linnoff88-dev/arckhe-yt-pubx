@@ -1,6 +1,6 @@
 # yt-pubx — publish any video to YouTube with one command
 
-[![yt-pubx](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-yt-pubx/guia/en/)
+[![yt-pubx](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-yt-pubx/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
