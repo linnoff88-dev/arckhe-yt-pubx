@@ -1,6 +1,6 @@
 # yt-pubx — publish any video to YouTube with one command
 
-[![yt-pubx](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-yt-pubx/yt-pubx/guia/en/)
+[![yt-pubx](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-yt-pubx/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ yt-pubx is a command-line program that publishes videos to YouTube for you. It i
 
 ## 📖 User guide
 
-Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-yt-pubx/yt-pubx/guia/en/**
+Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-yt-pubx/guia/en/**
 
 ---
 
