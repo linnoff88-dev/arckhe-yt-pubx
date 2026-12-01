@@ -28,7 +28,7 @@ CONFIG = Path(os.environ.get('YTPUBX_CONFIG', Path.home() / '.config/yt-pubx')).
 if not CONFIG.exists():
     CONFIG = Path(__file__).resolve().parent / 'ia.exemplo.yaml'
 ETAPAS = tuple(yaml.safe_load(CONFIG.read_text())['etapas'])
-CONFIG_ENV = 'ARCKHé AI_IA_CONFIG_' + re.sub(r'[^A-Z0-9]', '_', RAIZ.name.upper() + '_' + Path(__file__).resolve().parent.name.upper())
+CONFIG_ENV = 'ARCKHÉ AI_IA_CONFIG_' + re.sub(r'[^A-Z0-9]', '_', RAIZ.name.upper() + '_' + Path(__file__).resolve().parent.name.upper())
 
 ESFORCOS = {'claude': {'low', 'medium', 'high', 'xhigh', 'max'},
             'codex': {'low', 'medium', 'high', 'xhigh'},
@@ -38,7 +38,7 @@ ESFORCOS = {'claude': {'low', 'medium', 'high', 'xhigh', 'max'},
 
 # Trava de cota compartilhada (17/11/2026): mesma tabela `pools` do EngineBridge (~/.local/state/enginebridge).
 # Só usa `blocked` e `until`; nunca a concessão exclusiva (lease), para não serializar os crons.
-COTA_DB_ENV = 'ARCKHé AI_COTA_DB'
+COTA_DB_ENV = 'ARCKHÉ AI_COTA_DB'
 COTA_PADRAO_S = 3600          # recusa de cota sem horário legível
 LIMITE_CURTO_S = 300          # rate limit momentâneo (429 sem usage_limit_reached)
 MESES = {m: i for i, m in enumerate(['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'], 1)}
@@ -143,7 +143,7 @@ PREFIXO_NIVEL = {'codex': 'CODEX', 'claude': 'CLAUDE', 'anthropic': 'CLAUDE', 'o
 
 
 def _modelos_env():
-    p = Path(os.environ.get('ARCKHé AI_MODELOS_ENV', Path.home()/'.config/arckhe/modelos.env')).expanduser()
+    p = Path(os.environ.get('ARCKHÉ AI_MODELOS_ENV', Path.home()/'.config/arckhe/modelos.env')).expanduser()
     v = {}
     for linha in p.read_text().splitlines():
         linha = linha.strip()
@@ -164,12 +164,12 @@ def resolver_niveis(d):
             nivel, pre = c['modelo'], PREFIXO_NIVEL.get(c.get('motor'))
             if not pre:
                 raise ValueError(f'nível {nivel} não existe para o motor {c.get("motor")} no modelos.env')
-            m = env.get(f'ARCKHé AI_{pre}_{nivel}') or (env.get(f'ARCKHé AI_{pre}_TOPO') if nivel == 'SUPER' else '')
+            m = env.get(f'ARCKHÉ AI_{pre}_{nivel}') or (env.get(f'ARCKHÉ AI_{pre}_TOPO') if nivel == 'SUPER' else '')
             if not m:
-                raise ValueError(f'ARCKHé AI_{pre}_{nivel} vazio no modelos.env')
+                raise ValueError(f'ARCKHÉ AI_{pre}_{nivel} vazio no modelos.env')
             c['modelo'] = m
             if c.get('esforco') in (None, nivel):
-                c['esforco'] = env.get(f'ARCKHé AI_{pre}_{nivel}_EFFORT') or 'medium'
+                c['esforco'] = env.get(f'ARCKHÉ AI_{pre}_{nivel}_EFFORT') or 'medium'
     return d
 
 
