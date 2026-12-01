@@ -14,13 +14,13 @@
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -108,9 +108,9 @@
   <a class="brand" href="#top"><span class="emoji">📤</span> yt-pubx</a>
   <span class="sep">|</span>
   <span class="clubpro">
-    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-yt-pubx" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-yt-pubx/arckhe-yt-pubx" target="_blank" rel="noopener">ARCKHÉ AI</a>
     <span class="sep">-</span>
-    <a class="pro" href="https://arckhe.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="pro" href="https://linnoff88-dev.github.io/arckhe-yt-pubx" target="_blank" rel="noopener">PRO</a>
   </span>
   <div class="links">
     <a class="sec" href="#oque">What it is</a>
@@ -120,7 +120,7 @@
     <a class="sec" href="#roadmap">Roadmap</a>
     <span class="lang"><a href="../">PT</a><a class="on" href="./">EN</a><a href="../es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/yt-pubx" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-yt-pubx" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -133,10 +133,10 @@
       <p class="lead">You point to the video and give the context. Codex writes the title, description and tags and draws the thumbnail art; yt-pubx applies your brand, publishes to the right channel and hands back the link.</p>
       <div class="cta">
         <a class="btn" href="#guia">Start the guide</a>
-        <a class="btn ghost" href="https://github.com/linnoff88-dev/yt-pubx" target="_blank" rel="noopener">View on GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-yt-pubx" target="_blank" rel="noopener">View on GitHub</a>
       </div>
     </div>
-    <figure><img src="../assets/banner-en.jpg" alt="yt-pubx banner: publish to YouTube with one command"></figure>
+    <figure><img src="../assets/../capa/capa.png" alt="yt-pubx banner: publish to YouTube with one command"></figure>
   </div>
 </header>
 
@@ -149,7 +149,7 @@
   <span class="chip">What it is</span>
   <h2>From file to published video, without opening Studio</h2>
   <p class="sub">A single Python file. The configuration and tokens stay on your machine.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-en.jpg" alt="yt-pubx features in six cards" loading="lazy" style="width:100%;display:block"></figure>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/../capa/capa.png" alt="yt-pubx features in six cards" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3">
     <div class="card"><h3>✍️ Codex writes</h3><p>A title of up to 90 characters, a description with bullet points and only the links you provided, tags, and the thumbnail phrase and scene. All through your Codex subscription, with no model API key.</p></div>
     <div class="card"><h3>🖼️ Thumbnail with your brand</h3><p>The art comes from the Codex image generator; yt-pubx darkens the text side and applies the phrase, the brand label and the colors defined for each channel.</p></div>
@@ -196,8 +196,8 @@
 
   <div class="step"><div class="b">1</div><div>
     <h3>Install and create the configuration</h3>
-    <p>Clone the repository, put the command on your PATH and generate the sample file at <code>~/.config/yt-pubx/config.json</code>.</p>
-<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/yt-pubx.git</span>
+    <p>Clone the repository, put the command on your PATH and generate the sample file at <code>~/.config/arckhe-yt-pubx/config.json</code>.</p>
+<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/arckhe-yt-pubx.git</span>
 <span class="k">cd</span> yt-pubx && <span class="k">ln -s</span> "$PWD/yt-pubx" ~/.local/bin/yt-pubx
 <span class="k">yt-pubx init</span></pre>
   </div></div>
@@ -206,7 +206,7 @@
     <h3>Enable YouTube in Google Cloud</h3>
     <p>At <a href="https://console.cloud.google.com/" target="_blank" rel="noopener">console.cloud.google.com</a>: create a project; under <b>APIs &amp; Services → Library</b> enable the <b>YouTube Data API v3</b>; on the <b>OAuth consent screen</b> choose "External" and add the email of the account that owns the channel as a test user; under <b>Credentials → Create credentials → OAuth client ID</b> choose <b>Desktop app</b> and download the JSON.</p>
 <pre><span class="c"># keep the JSON outside any repository</span>
-<span class="k">mv</span> ~/Downloads/client_secret_*.json ~/.config/yt-pubx/</pre>
+<span class="k">mv</span> ~/Downloads/client_secret_*.json ~/.config/arckhe-yt-pubx/</pre>
   </div></div>
 
   <div class="step"><div class="b">3</div><div>
@@ -223,10 +223,10 @@
 
   <div class="step"><div class="b">4</div><div>
     <h3>Authorize the channel (once)</h3>
-    <p>It opens the browser; sign in with the account that owns the channel and accept. The token is stored in <code>~/.config/yt-pubx/tokens/</code> with permission 600. For another channel, create another block and repeat with its name.</p>
-<pre><span class="k">yt-pubx auth</span> principal --client-secret ~/.config/yt-pubx/client_secret_XXXX.json
+    <p>It opens the browser; sign in with the account that owns the channel and accept. The token is stored in <code>~/.config/arckhe-yt-pubx/tokens/</code> with permission 600. For another channel, create another block and repeat with its name.</p>
+<pre><span class="k">yt-pubx auth</span> principal --client-secret ~/.config/arckhe-yt-pubx/client_secret_XXXX.json
 <span class="k">yt-pubx canais</span>   <span class="c"># * principal  My Channel  ...  ok</span></pre>
-<p><strong>Authorization error?</strong> <code>redirect_uri_mismatch</code>, a broken link, browser on another machine: the <a href="https://github.com/linnoff88-dev/yt-pubx/blob/main/docs/autorizar-canal.en.md">jargon-free step-by-step guide</a> shows every Google error and the way out. If the final page shows a connection error, copy the URL from the address bar and paste it into the <code>auth</code> terminal.</p>
+<p><strong>Authorization error?</strong> <code>redirect_uri_mismatch</code>, a broken link, browser on another machine: the <a href="https://github.com/linnoff88-dev/arckhe-yt-pubx/blob/main/docs/autorizar-canal.en.md">jargon-free step-by-step guide</a> shows every Google error and the way out. If the final page shows a connection error, copy the URL from the address bar and paste it into the <code>auth</code> terminal.</p>
   </div></div>
 
   <div class="step"><div class="b">5</div><div>
@@ -234,13 +234,13 @@
     <p><code>--dry-run</code> generates the title, description, tags and thumbnail and shows everything without publishing. Open the <code>thumb.jpg</code> in the folder it points to.</p>
 <pre><span class="k">yt-pubx publicar</span> aula.mp4 --legenda aula.srt \
   --contexto <span class="s">"Lesson 3 of course X. Page: https://exemplo.com/curso"</span> --dry-run
-<span class="c"># PLANO: ~/.local/share/yt-pubx/trabalhos/20261007-163325-aula-mp4/plano.json</span></pre>
+<span class="c"># PLANO: ~/.local/share/arckhe-yt-pubx/trabalhos/20261007-163325-aula-mp4/plano.json</span></pre>
   </div></div>
 
   <div class="step"><div class="b">6</div><div>
     <h3>Publish what you reviewed</h3>
     <p><code>--plano</code> reuses the text and the art without generating them again. You can change just the thumbnail phrase. At the end you get the video link and the Studio link.</p>
-<pre><span class="k">yt-pubx publicar</span> aula.mp4 --plano ~/.local/share/yt-pubx/trabalhos/<span class="s">&lt;folder&gt;</span>/plano.json \
+<pre><span class="k">yt-pubx publicar</span> aula.mp4 --plano ~/.local/share/arckhe-yt-pubx/trabalhos/<span class="s">&lt;folder&gt;</span>/plano.json \
   --frase-thumb <span class="s">"From zero to live"</span>
 <span class="c"># URL: https://www.youtube.com/watch?v=...</span></pre>
   </div></div>
@@ -290,8 +290,8 @@ check the title and description and publish with --plano &lt;folder&gt;/plano.js
   <div class="wrap">
     <div class="pill">Python</div><div class="pill">YouTube Data API v3</div><div class="pill">Codex CLI</div><div class="pill">MIT</div>
     <p style="margin-top:18px">yt-pubx · not a product of Google, YouTube or OpenAI ·
-      <a href="https://github.com/linnoff88-dev/yt-pubx">github.com/linnoff88-dev/yt-pubx</a> ·
-      <a href="https://linnoff88-dev.github.io/arckhe-yt-pubx">ARCKHÉ AI</a></p>
+      <a href="https://github.com/linnoff88-dev/arckhe-yt-pubx">github.com/linnoff88-dev/arckhe-yt-pubx</a> ·
+      <a href="https://linnoff88-dev.github.io/arckhe-yt-pubx/arckhe-yt-pubx">ARCKHÉ AI</a></p>
   </div>
 </footer>
 

@@ -14,13 +14,13 @@
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -108,9 +108,9 @@
   <a class="brand" href="#top"><span class="emoji">📤</span> yt-pubx</a>
   <span class="sep">|</span>
   <span class="clubpro">
-    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-yt-pubx" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-yt-pubx/arckhe-yt-pubx" target="_blank" rel="noopener">ARCKHÉ AI</a>
     <span class="sep">-</span>
-    <a class="pro" href="https://arckhe.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="pro" href="https://linnoff88-dev.github.io/arckhe-yt-pubx" target="_blank" rel="noopener">PRO</a>
   </span>
   <div class="links">
     <a class="sec" href="#oque">Qué es</a>
@@ -120,7 +120,7 @@
     <a class="sec" href="#roadmap">Roadmap</a>
     <span class="lang"><a href="../">PT</a><a href="../en/">EN</a><a class="on" href="./">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/yt-pubx" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-yt-pubx" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -133,10 +133,10 @@
       <p class="lead">Tú indicas el video y das el contexto. Codex escribe el título, la descripción y las etiquetas y diseña el arte de la miniatura; yt-pubx aplica tu marca, publica en el canal correcto y te devuelve el enlace.</p>
       <div class="cta">
         <a class="btn" href="#guia">Empezar la guía</a>
-        <a class="btn ghost" href="https://github.com/linnoff88-dev/yt-pubx" target="_blank" rel="noopener">Ver en GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-yt-pubx" target="_blank" rel="noopener">Ver en GitHub</a>
       </div>
     </div>
-    <figure><img src="../assets/banner-es.jpg" alt="Banner de yt-pubx: publica en YouTube con un comando"></figure>
+    <figure><img src="../assets/../capa/capa.png" alt="Banner de yt-pubx: publica en YouTube con un comando"></figure>
   </div>
 </header>
 
@@ -149,7 +149,7 @@
   <span class="chip">Qué es</span>
   <h2>Del archivo al video publicado, sin abrir Studio</h2>
   <p class="sub">Un único archivo Python. La configuración y los tokens se quedan en tu máquina.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-es.jpg" alt="Funciones de yt-pubx en seis tarjetas" loading="lazy" style="width:100%;display:block"></figure>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/../capa/capa.png" alt="Funciones de yt-pubx en seis tarjetas" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3">
     <div class="card"><h3>✍️ Codex escribe</h3><p>Título de hasta 90 caracteres, descripción con puntos y solo los enlaces que tú pasaste, etiquetas, y la frase y la escena de la miniatura. Todo con tu suscripción de Codex, sin clave de API de modelo.</p></div>
     <div class="card"><h3>🖼️ Miniatura con tu marca</h3><p>El arte sale del generador de imágenes de Codex; yt-pubx oscurece el lado del texto y aplica la frase, la etiqueta de la marca y los colores definidos para cada canal.</p></div>
@@ -196,8 +196,8 @@
 
   <div class="step"><div class="b">1</div><div>
     <h3>Instala y crea la configuración</h3>
-    <p>Clona el repositorio, deja el comando en el PATH y genera el archivo de ejemplo en <code>~/.config/yt-pubx/config.json</code>.</p>
-<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/yt-pubx.git</span>
+    <p>Clona el repositorio, deja el comando en el PATH y genera el archivo de ejemplo en <code>~/.config/arckhe-yt-pubx/config.json</code>.</p>
+<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/arckhe-yt-pubx.git</span>
 <span class="k">cd</span> yt-pubx && <span class="k">ln -s</span> "$PWD/yt-pubx" ~/.local/bin/yt-pubx
 <span class="k">yt-pubx init</span></pre>
   </div></div>
@@ -206,7 +206,7 @@
     <h3>Habilita YouTube en Google Cloud</h3>
     <p>En <a href="https://console.cloud.google.com/" target="_blank" rel="noopener">console.cloud.google.com</a>: crea un proyecto; en <b>APIs y servicios → Biblioteca</b> habilita la <b>YouTube Data API v3</b>; en la <b>Pantalla de consentimiento de OAuth</b> elige "Externo" y agrega el correo de la cuenta dueña del canal como usuario de prueba (<b>Usuarios de prueba</b>); en <b>Credenciales → Crear credenciales → ID de cliente de OAuth</b> elige <b>App de escritorio</b> y descarga el JSON.</p>
 <pre><span class="c"># guarda el JSON fuera de cualquier repositorio</span>
-<span class="k">mv</span> ~/Downloads/client_secret_*.json ~/.config/yt-pubx/</pre>
+<span class="k">mv</span> ~/Downloads/client_secret_*.json ~/.config/arckhe-yt-pubx/</pre>
   </div></div>
 
   <div class="step"><div class="b">3</div><div>
@@ -223,10 +223,10 @@
 
   <div class="step"><div class="b">4</div><div>
     <h3>Autoriza el canal (una vez)</h3>
-    <p>Abre el navegador; entra con la cuenta dueña del canal y acepta. El token queda en <code>~/.config/yt-pubx/tokens/</code> con permiso 600. Para otro canal, crea otro bloque y repite con su nombre.</p>
-<pre><span class="k">yt-pubx auth</span> principal --client-secret ~/.config/yt-pubx/client_secret_XXXX.json
+    <p>Abre el navegador; entra con la cuenta dueña del canal y acepta. El token queda en <code>~/.config/arckhe-yt-pubx/tokens/</code> con permiso 600. Para otro canal, crea otro bloque y repite con su nombre.</p>
+<pre><span class="k">yt-pubx auth</span> principal --client-secret ~/.config/arckhe-yt-pubx/client_secret_XXXX.json
 <span class="k">yt-pubx canais</span>   <span class="c"># * principal  Mi Canal  ...  ok</span></pre>
-<p><strong>¿Error en la autorización?</strong> <code>redirect_uri_mismatch</code>, enlace cortado, navegador en otra máquina: el <a href="https://github.com/linnoff88-dev/yt-pubx/blob/main/docs/autorizar-canal.es.md">paso a paso sin términos técnicos</a> muestra cada error de Google y la salida. Si la página final da error de conexión, copia la URL de la barra y pégala en la terminal del <code>auth</code>.</p>
+<p><strong>¿Error en la autorización?</strong> <code>redirect_uri_mismatch</code>, enlace cortado, navegador en otra máquina: el <a href="https://github.com/linnoff88-dev/arckhe-yt-pubx/blob/main/docs/autorizar-canal.es.md">paso a paso sin términos técnicos</a> muestra cada error de Google y la salida. Si la página final da error de conexión, copia la URL de la barra y pégala en la terminal del <code>auth</code>.</p>
   </div></div>
 
   <div class="step"><div class="b">5</div><div>
@@ -234,13 +234,13 @@
     <p>El <code>--dry-run</code> genera título, descripción, etiquetas y miniatura y muestra todo sin publicar. Abre la <code>thumb.jpg</code> de la carpeta indicada.</p>
 <pre><span class="k">yt-pubx publicar</span> aula.mp4 --legenda aula.srt \
   --contexto <span class="s">"Clase 3 del curso X. Página: https://exemplo.com/curso"</span> --dry-run
-<span class="c"># PLANO: ~/.local/share/yt-pubx/trabalhos/20261007-163325-aula-mp4/plano.json</span></pre>
+<span class="c"># PLANO: ~/.local/share/arckhe-yt-pubx/trabalhos/20261007-163325-aula-mp4/plano.json</span></pre>
   </div></div>
 
   <div class="step"><div class="b">6</div><div>
     <h3>Publica lo que revisaste</h3>
     <p>El <code>--plano</code> reutiliza el texto y el arte, sin generarlos de nuevo. Puedes cambiar solo la frase de la miniatura. Al final aparecen el enlace del video y el de Studio.</p>
-<pre><span class="k">yt-pubx publicar</span> aula.mp4 --plano ~/.local/share/yt-pubx/trabalhos/<span class="s">&lt;carpeta&gt;</span>/plano.json \
+<pre><span class="k">yt-pubx publicar</span> aula.mp4 --plano ~/.local/share/arckhe-yt-pubx/trabalhos/<span class="s">&lt;carpeta&gt;</span>/plano.json \
   --frase-thumb <span class="s">"De cero al aire"</span>
 <span class="c"># URL: https://www.youtube.com/watch?v=...</span></pre>
   </div></div>
@@ -290,8 +290,8 @@ revisa título y descripción y publica con --plano &lt;carpeta&gt;/plano.json.<
   <div class="wrap">
     <div class="pill">Python</div><div class="pill">YouTube Data API v3</div><div class="pill">Codex CLI</div><div class="pill">MIT</div>
     <p style="margin-top:18px">yt-pubx · no es un producto de Google, de YouTube ni de OpenAI ·
-      <a href="https://github.com/linnoff88-dev/yt-pubx">github.com/linnoff88-dev/yt-pubx</a> ·
-      <a href="https://linnoff88-dev.github.io/arckhe-yt-pubx">ARCKHÉ AI</a></p>
+      <a href="https://github.com/linnoff88-dev/arckhe-yt-pubx">github.com/linnoff88-dev/arckhe-yt-pubx</a> ·
+      <a href="https://linnoff88-dev.github.io/arckhe-yt-pubx/arckhe-yt-pubx">ARCKHÉ AI</a></p>
   </div>
 </footer>
 
