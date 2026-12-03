@@ -16,7 +16,7 @@ api:
   autorizacao: ''
   etapas_autorizadas: []
   arquivo_chaves: ~/projetos/wifi/.env
-  chave_nome: arckhepro-api-key
+  chave_nome: ARCKHÉ AI-api-key
   openai:
     autorizada: false
     autorizacao: ''
