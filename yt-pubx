@@ -322,9 +322,9 @@ Não use os caracteres < e >."""
     dados = json.loads(m.group(0))
     if idioma_alvo.lower().split('-')[0] != 'pt':
         import shutil
-        tradutor = shutil.which('inema-traduz')
+        tradutor = shutil.which('arckhe-traduz')
         if not tradutor:
-            raise RuntimeError('Tradução exige inema-traduz pela assinatura')
+            raise RuntimeError('Tradução exige arckhe-traduz pela assinatura')
         campos = {k: dados[k] for k in ('titulo', 'descricao', 'tags', 'frase_thumb')}
         pedido = ('Traduza os valores textuais deste JSON para '+idioma_alvo+'. Preserve chaves, estrutura, '
                   'números, URLs, nomes de marcas/produtos e quantidade de tags. Responda só o JSON traduzido, sem crases.\n'+json.dumps(campos,ensure_ascii=False))
